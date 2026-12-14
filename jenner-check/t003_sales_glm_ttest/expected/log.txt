@@ -1,0 +1,138 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          Data Root_Customer;
+5           INFILE datalines truncover;
+6           INPUT Acctno $ 1-14 Actdt mmddyy10. +1  Deactdt mmddyy10. DeactReason $ 38-48 GoodCredit 53
+7                 RatePlan 62 DealerType $ 65-67 Age 74-76 Province $ 80-82 +1 Sales DOLLAR12.2;
+8           format Sales DOLLAR12.2 Actdt Deactdt mmddyy10.;
+9           label 	Acctno		= "Account Number"
+10                	Actdt		= "Activation Date"
+11         		Deactdt		= "Deactivation Date"
+12         		DeactReason	= "Deactivation Reason"
+13         		GoodCredit	= "Good Credit"
+14         		RatePlan	= "Rate Plan"
+15         		DealerType	= "Dealer Type"
+16         		Age			= "Customer Age"
+17         		Province	= "Province"
+18         		Sales		= "Sales Amount"
+19                 ;
+20         datalines;
+76         ;
+77         RUN;
+
+NOTE: The data set WORK.ROOT_CUSTOMER has 55 observations and 10 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+78
+79         PROC FORMAT;
+80          VALUE agegroupfmt
+81                 low-<21 ='<=20'
+82         		21- <41 ='21-40'
+83         		41- <61 ='41-60'
+84         		61-high ='Senior'
+85                 ;
+86         RUN;
+NOTE: Format AGEGROUPFMT has been output.
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+87
+88         Data Customer1;
+89           set Root_Customer;
+90           length Customer_Status $15;
+91           If missing(Deactdt) then Customer_Status = "Active";
+92           else Customer_Status = "Deactivated";
+93         	Age_Group = age;
+94         	if missing (sales) then sales=0;
+95         	format Age_Group agegroupfmt.;
+96         Run;
+
+NOTE: There were 55 observations read from the data set WORK.ROOT_CUSTOMER.
+NOTE: The data set WORK.CUSTOMER1 has 55 observations and 12 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+97
+98         TITLE ' ';
+99         proc means data=Customer1 mean clm sum;
+100        var sales;
+101        class Customer_Status;
+102        run;
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+103
+104        proc glm data=Customer1;
+105        class Customer_Status;
+106        model sales = Customer_Status;
+107        means Customer_Status / hovtest=levene(type=abs) welch;
+108        run;
+109
+110        proc ttest data=Customer1;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+111        var sales;
+112        class Customer_Status;
+113        run;
+NOTE: PROCEDURE TTEST used (Total process time):
+      real time           0.31 seconds
+      cpu time            0.29 seconds
+      
+
+114
+115        proc means data=Customer1 mean clm sum;
+116        var sales;
+117        class GoodCredit;
+118        run;
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+119
+120        proc ttest data=Customer1;
+121        var sales;
+122        class GoodCredit;
+123        run;
+NOTE: PROCEDURE TTEST used (Total process time):
+      real time           0.26 seconds
+      cpu time            0.26 seconds
+      
+
+124
+125        proc means data=Customer1 mean clm sum;
+126        var sales;
+127        class Age_Group;
+128        run;
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+129
+130        proc glm data=Customer1;
+131        class Age_Group;
+132        model sales = Age_Group;
+133        means Age_Group / hovtest=levene(type=abs) welch;
+134        run;
+135        quit;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+

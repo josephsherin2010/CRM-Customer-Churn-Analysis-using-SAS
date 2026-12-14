@@ -1,0 +1,116 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          Data Root_Customer;
+5           INFILE datalines truncover;
+6           INPUT Acctno $ 1-14 Actdt mmddyy10. +1  Deactdt mmddyy10. DeactReason $ 38-48 GoodCredit 53
+7                 RatePlan 62 DealerType $ 65-67 Age 74-76 Province $ 80-82 +1 Sales DOLLAR12.2;
+8           format Sales DOLLAR12.2 Actdt Deactdt mmddyy10.;
+9           label 	Acctno		= "Account Number"
+10                	Actdt		= "Activation Date"
+11         		Deactdt		= "Deactivation Date"
+12         		DeactReason	= "Deactivation Reason"
+13         		GoodCredit	= "Good Credit"
+14         		RatePlan	= "Rate Plan"
+15         		DealerType	= "Dealer Type"
+16         		Age			= "Customer Age"
+17         		Province	= "Province"
+18         		Sales		= "Sales Amount"
+19                 ;
+20         datalines;
+76         ;
+77         RUN;
+
+NOTE: The data set WORK.ROOT_CUSTOMER has 55 observations and 10 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+78
+79         Data Customer;
+80           set Root_Customer;
+81           length Active_Customer $15;
+82           If missing(Deactdt) then Active_Customer = "Active";
+83           else Active_Customer = "Deactivated";
+84         Run;
+
+NOTE: There were 55 observations read from the data set WORK.ROOT_CUSTOMER.
+NOTE: The data set WORK.CUSTOMER has 55 observations and 11 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+85
+86         proc sql;
+87         select count(Actdt) as Activated_Count, count(Deactdt) as Deactivated_Count from Root_Customer;
+88         select count(*) as Total_Obs,count(distinct Acctno) as Unique_AccNo from Customer;
+89         quit;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.02 seconds
+      
+
+90         Proc freq data=Customer;
+91         	table Active_Customer /NOCUM;
+92         	title "Activated and Deactivated Customer Frequency";
+93         Run;
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+94
+95         Data deactivated_customer;
+96           set Customer;
+97           where Deactdt is not MISSING;
+98         Run;
+
+NOTE: There were 19 observations read from the data set WORK.CUSTOMER.
+      WHERE Deactdt is not null;
+NOTE: The data set WORK.DEACTIVATED_CUSTOMER has 19 observations and 11 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+99         Proc freq data=deactivated_customer;
+100        table DeactReason;
+101        title "DEACTIVATION REASON";
+102        Run;
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+103
+104        proc sql;
+105            create table temp_customer as
+106        	select count(Acctno) as Total_Customers,
+107        	min(Actdt) as Earliest_Activation_Date,
+108        	max(Actdt) as Latest_Activation_Date,
+109            min(Deactdt) as Earliest_Deactivation_Date,
+110        	max(Deactdt) as Latest_Deactivation_Date
+111        	from Customer;
+NOTE: Table WORK.TEMP_CUSTOMER created, with 1 rows and 5 columns.
+112        quit;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+113
+114        proc print data=temp_customer;
+115         format Earliest_Activation_Date Latest_Activation_Date Earliest_Deactivation_Date Latest_Deactivation_Date date9.;
+116         title "Earliest Activation and Deactivation Date";
+117        run;
+
+NOTE: There were 1 observations read from the data set WORK.TEMP_CUSTOMER.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+
