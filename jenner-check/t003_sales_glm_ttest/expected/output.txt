@@ -1,0 +1,221 @@
+                                                                                   21:32 Monday, December 14, 2026     1
+
+                                                  The MEANS Procedure
+
+                                        Analysis Variable : Sales Sales Amount
+
+                                      N                       Lower 95%       Upper 95%
+                 Customer_Status    Obs            Mean     CL for Mean     CL for Mean             Sum
+                 --------------------------------------------------------------------------------------
+                 Active              36     160.9444444      75.8385338     246.0503550    5794.0000000
+
+                 Deactivated         19     135.7894737      33.6180184     237.9609289    2580.0000000
+                 --------------------------------------------------------------------------------------
+
+                                                                                   21:32 Monday, December 14, 2026     2
+
+                                                   The GLM Procedure
+                                                Class Level Information           
+
+                                     Class              Levels  Values            
+                                     ---------------  --------  ------------------
+                                     Customer_Status         2  Active Deactivated
+
+                                         Number of Observations Read        55
+                                         Number of Observations Used        55
+
+                                                                                   21:32 Monday, December 14, 2026     3
+
+                                                   The GLM Procedure
+                                        Dependent Variable: Sales Sales Amount                 
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   1     7869.390     7869.390      0.14    0.7118
+                        Error                  53  3023223.047    57041.944                    
+                        Corrected Total        54  3031092.436                                 
+
+                                    R-Square  Coeff Var  Root MSE  Sales Amount Mean
+                                    --------  ---------  --------  -----------------
+                                    0.002596   156.8653  238.8346           152.2545
+
+                        Source                 DF    Type I SS  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Customer_Status         1  7869.389580  7869.389580      0.14    0.7118
+
+                        Source                 DF  Type III SS  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Customer_Status         1  7869.389580  7869.389580      0.14    0.7118
+
+                                           Means for Effect: Customer_Status     
+
+                                      Level             Mean    Std Dev         N
+                                      -----------  ---------  ---------  --------
+                                      Active       160.94444  251.53119        36
+                                      Deactivated  135.78947  211.98076        19
+
+                                       Levene's Test for Homogeneity of Variance
+
+                                       Statistic    Pr > F
+                                       ---------  --------
+                                          0.7164    0.4011
+
+                                            Welch's ANOVA for Sales Amount        
+
+                                     Source                 DF   F Value    Pr > F
+                                     ---------------  --------  --------  --------
+                                     Customer_Status    1.0000      0.15    0.6972
+                                     Error             42.5946                    
+
+                                                                                   21:32 Monday, December 14, 2026     4
+
+                                                  The TTEST Procedure
+                                                Variable:  Sales Amount
+
+               Customer_Status  Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+               ---------------  -------------  --------  --------  --------  --------  --------  --------
+               Active                                36     160.9     251.5   41.9219         0    1067.0
+               Deactivated                           19     135.8     212.0   48.6317   20.0000     915.0
+               Diff (1-2)       Pooled                    25.1550     238.8   67.7252                    
+               Diff (1-2)       Satterthwaite             25.1550             64.2066                    
+
+               Customer_Status  Method             Mean     95% CL Mean       Std Dev    95% CL Std Dev  
+               ---------------  -------------  --------  --------  --------  --------  --------  --------
+               Active                             160.9   75.8385     246.1     251.5     204.0     328.1
+               Deactivated                        135.8   33.6180     238.0     212.0     160.2     313.5
+               Diff (1-2)       Pooled          25.1550    -110.7     161.0     238.8     200.8     294.8
+               Diff (1-2)       Satterthwaite   25.1550    -104.4     154.7                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            53      0.37    0.7118
+                                 Satterthwaite  Unequal      42.595      0.39    0.6972
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F        35        18      1.41    0.4441
+
+                                                                                   21:32 Monday, December 14, 2026     5
+
+                                                  The MEANS Procedure
+
+                                        Analysis Variable : Sales Sales Amount
+
+                                    N                       Lower 95%       Upper 95%
+                   Good Credit    Obs            Mean     CL for Mean     CL for Mean             Sum
+                  -----------------------------------------------------------------------------------
+                             0     21     148.2857143      55.9010529     240.6703756    3114.0000000
+
+                             1     34     154.7058824      64.4783178     244.9334469    5260.0000000
+                  -----------------------------------------------------------------------------------
+
+                                                                                   21:32 Monday, December 14, 2026     6
+
+                                                  The TTEST Procedure
+                                                Variable:  Sales Amount
+
+                 Good Credit  Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                 -----------  -------------  --------  --------  --------  --------  --------  --------
+                 0                                 21     148.3     203.0   44.2887         0     685.0
+                 1                                 34     154.7     258.6   44.3484         0    1067.0
+                 Diff (1-2)   Pooled                    -6.4202     239.1   66.3675                    
+                 Diff (1-2)   Satterthwaite             -6.4202             62.6759                    
+
+                 Good Credit  Method             Mean     95% CL Mean       Std Dev    95% CL Std Dev  
+                 -----------  -------------  --------  --------  --------  --------  --------  --------
+                 0                              148.3   55.9011     240.7     203.0     155.3     293.1
+                 1                              154.7   64.4783     244.9     258.6     208.6     340.4
+                 Diff (1-2)   Pooled          -6.4202    -139.5     126.7     239.1     201.0     295.2
+                 Diff (1-2)   Satterthwaite   -6.4202    -132.3     119.5                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            53     -0.10    0.9233
+                                 Satterthwaite  Unequal      49.844     -0.10    0.9188
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F        33        20      1.62    0.2558
+
+                                                                                   21:32 Monday, December 14, 2026     7
+
+                                                  The MEANS Procedure
+
+                                        Analysis Variable : Sales Sales Amount
+
+                                   N                       Lower 95%       Upper 95%
+                    Age_Group    Obs            Mean     CL for Mean     CL for Mean             Sum
+                    --------------------------------------------------------------------------------
+                    <=20           6      66.8333333      14.9592863     118.7073804     401.0000000
+
+                    21-40          9     223.2222222     -71.4546652     517.8991096    2009.0000000
+
+                    41-60         18      88.8888889      23.1199990     154.6577788    1600.0000000
+
+                    Senior        20     195.9000000      73.9464598     317.8535402    3918.0000000
+                    --------------------------------------------------------------------------------
+
+                                                                                   21:32 Monday, December 14, 2026     8
+
+                                                   The GLM Procedure
+                                                Class Level Information           
+
+                                      Class        Levels  Values                 
+                                      ---------  --------  -----------------------
+                                      Age_Group         4  21-40 41-60 <=20 Senior
+
+                                         Number of Observations Read        55
+                                         Number of Observations Used        53
+
+                                                                                   21:32 Monday, December 14, 2026     9
+
+                                                   The GLM Procedure
+                                        Dependent Variable: Sales Sales Amount                 
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   3   199102.901    66367.634      1.17    0.3301
+                        Error                  49  2775393.967    56640.693                    
+                        Corrected Total        52  2974496.868                                 
+
+                                    R-Square  Coeff Var  Root MSE  Sales Amount Mean
+                                    --------  ---------  --------  -----------------
+                                    0.066937   159.1023  237.9931           149.5849
+
+                           Source           DF    Type I SS  Mean Square   F Value    Pr > F
+                           ---------  --------  -----------  -----------  --------  --------
+                           Age_Group         3  199102.9013   66367.6338      1.17    0.3301
+
+                           Source           DF  Type III SS  Mean Square   F Value    Pr > F
+                           ---------  --------  -----------  -----------  --------  --------
+                           Age_Group         3  199102.9013   66367.6338      1.17    0.3301
+
+                                              Means for Effect: Age_Group       
+
+                                        Level          Mean    Std Dev         N
+                                        --------  ---------  ---------  --------
+                                        21-40     223.22222  383.36040         9
+                                        41-60      88.88889  132.25505        18
+                                        <=20       66.83333   49.43042         6
+                                        Senior    195.90000  260.57647        20
+
+                                       Levene's Test for Homogeneity of Variance
+
+                                       Statistic    Pr > F
+                                       ---------  --------
+                                          5.6122    0.0022
+
+                                            Welch's ANOVA for Sales Amount     
+
+                                        Source           DF   F Value    Pr > F
+                                        ---------  --------  --------  --------
+                                        Age_Group    3.0000      1.77    0.1822
+                                        Error       22.3772                    
+
+

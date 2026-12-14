@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_sales_glm_ttest",
+  "source_file": "Sherin_Project_Code AdvSAS.sas",
+  "source_blob_sha": "975bdfbe5e79bf0383228ee286198a9d777598d1",
+  "source_commit": "ab9c56e9eac3cd78ace795bdbdd7fe2025c42943",
+  "notes": "Sales by account status, credit and age group: PROC MEANS CLM, GLM with Levene/Welch, PROC TTEST. Edits: INFILE path replaced by inline datalines (same INPUT statement), only the steps listed run."
+}

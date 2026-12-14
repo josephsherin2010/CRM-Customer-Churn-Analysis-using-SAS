@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-14T21:32:28Z",
+  "_captured_run_id": "r_7165db75566b4d818edc82d08af57409",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.ROOT_CUSTOMER has 55 observations and 10 variables.",
+    "NOTE: There were 55 observations read from the data set WORK.ROOT_CUSTOMER."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

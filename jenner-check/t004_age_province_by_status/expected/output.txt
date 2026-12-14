@@ -1,0 +1,278 @@
+                           AGE DISTRIBUTION OF CUSTOMERS OF ACTIVE AND DEACTIVATED CUSTOMERS                           1
+                                                                                   21:32 Monday, December 14, 2026
+
+------------------------------------------------ Active_Customer=Active ------------------------------------------------
+
+                                                The UNIVARIATE Procedure
+                                             Variable:  Age  (Customer Age)
+
+                                                        Moments
+
+                            N                          36    Sum Weights                 36
+                            Mean               50.9444444    Sum Observations          1834
+                            Std Deviation      23.0700108    Variance            532.225397
+                            Skewness           -0.2040781    Kurtosis            -0.4013177
+                            Uncorrected SS         112060    Corrected SS        18627.8889
+                            Coeff Variation    45.2846449    Std Error Mean      3.84500179
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     50.94444     Std Deviation           23.07001
+                                 Median   52.50000     Variance               532.22540
+                                 Mode      4.00000     Range                   89.00000
+                                                       Interquartile Range     31.50000
+
+                         Note: The mode displayed is the smallest of 3 modes with a count of 2.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  13.24952    Pr > |t|    <.0001
+                                    Sign           M        18    Pr >= |M|   <.0001
+                                    Signed Rank    S       333    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.979890    Pr < W       0.7417
+                              Kolmogorov-Smirnov    D     0.058952    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.019667    Pr > W-Sq   >0.2500
+                              Anderson-Darling      A-Sq  0.165589    Pr > A-Sq   >0.2500
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max          93.0
+                                                 99%               93.0
+                                                 95%               89.0
+                                                 90%               85.0
+                                                 75% Q3            67.0
+                                                 50% Median        52.5
+                                                 25% Q1            35.5
+                                                 10%               17.0
+                                                 5%                 4.0
+                                                 1%                 4.0
+                                                 0% Min             4.0
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                              4       33           79        5
+                                              4       20           85       14
+                                             14       22           87        4
+                                             17       18           89       29
+                                             20        9           93       19
+
+
+
+                                                    Frequency Counts           
+
+                                                                  Percents
+                                            Value     Count      Cell       Cum
+                                         --------  --------  --------  --------
+                                                4         2       5.6       5.6
+                                               14         1       2.8       8.3
+                                               17         1       2.8      11.1
+                                               20         1       2.8      13.9
+                                               30         1       2.8      16.7
+                                               32         1       2.8      19.4
+                                               34         1       2.8      22.2
+                                               35         1       2.8      25.0
+                                               36         1       2.8      27.8
+                                               38         2       5.6      33.3
+                                               42         1       2.8      36.1
+                                               46         1       2.8      38.9
+                                               47         1       2.8      41.7
+                                               49         1       2.8      44.4
+                                               50         1       2.8      47.2
+                                               51         1       2.8      50.0
+                                               54         1       2.8      52.8
+                                               56         1       2.8      55.6
+                                               57         2       5.6      61.1
+                                               58         1       2.8      63.9
+                                               60         1       2.8      66.7
+                                               61         1       2.8      69.4
+                                               63         1       2.8      72.2
+                                               66         1       2.8      75.0
+                                               68         1       2.8      77.8
+                                               69         1       2.8      80.6
+                                               72         1       2.8      83.3
+                                               73         1       2.8      86.1
+                                               79         1       2.8      88.9
+                                               85         1       2.8      91.7
+                                               87         1       2.8      94.4
+                                               89         1       2.8      97.2
+                                               93         1       2.8     100.0
+
+
+                           AGE DISTRIBUTION OF CUSTOMERS OF ACTIVE AND DEACTIVATED CUSTOMERS                           2
+                                                                                   21:32 Monday, December 14, 2026
+
+--------------------------------------------- Active_Customer=Deactivated ----------------------------------------------
+
+                                                The UNIVARIATE Procedure
+                                             Variable:  Age  (Customer Age)
+
+                                                        Moments
+
+                            N                          17    Sum Weights                 17
+                            Mean               56.7647059    Sum Observations           965
+                            Std Deviation        22.02138    Variance            484.941176
+                            Skewness           -0.3715411    Kurtosis            -0.8068666
+                            Uncorrected SS          62537    Corrected SS        7759.05882
+                            Coeff Variation    38.7941409    Std Error Mean      5.34096916
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     56.76471     Std Deviation           22.02138
+                                 Median   55.00000     Variance               484.94118
+                                 Mode     45.00000     Range                   68.00000
+                                                       Interquartile Range     30.00000
+
+                         Note: The mode displayed is the smallest of 3 modes with a count of 2.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  10.62817    Pr > |t|    <.0001
+                                    Sign           M       8.5    Pr >= |M|   <.0001
+                                    Signed Rank    S      76.5    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.932658    Pr < W       0.2410
+                              Kolmogorov-Smirnov    D     0.120117    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.040635    Pr > W-Sq   >0.2500
+                              Anderson-Darling      A-Sq  0.352505    Pr > A-Sq   >0.2500
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max            86
+                                                 99%                 86
+                                                 95%                 86
+                                                 90%                 86
+                                                 75% Q3              75
+                                                 50% Median          55
+                                                 25% Q1              45
+                                                 10%                 22
+                                                 5%                  18
+                                                 1%                  18
+                                                 0% Min              18
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                             18       43           75       49
+                                             22       42           81       45
+                                             23       54           81       51
+                                             45       39           86       44
+                                             45       37           86       46
+
+
+                                                     Missing Values
+ 
+                                                         -----Percent Of-----
+                                          Missing                    Missing
+                                            Value   Count  All Obs       Obs
+
+                                                .       2    10.53    100.00
+
+
+
+                                                    Frequency Counts           
+
+                                                                  Percents
+                                            Value     Count      Cell       Cum
+                                         --------  --------  --------  --------
+                                               18         1       5.9       5.9
+                                               22         1       5.9      11.8
+                                               23         1       5.9      17.6
+                                               45         2      11.8      29.4
+                                               47         1       5.9      35.3
+                                               50         1       5.9      41.2
+                                               54         1       5.9      47.1
+                                               55         1       5.9      52.9
+                                               62         1       5.9      58.8
+                                               66         1       5.9      64.7
+                                               69         1       5.9      70.6
+                                               75         1       5.9      76.5
+                                               81         2      11.8      88.2
+                                               86         2      11.8     100.0
+
+                           AGE DISTRIBUTION OF CUSTOMERS OF ACTIVE AND DEACTIVATED CUSTOMERS                           3
+                                                                                   21:32 Monday, December 14, 2026
+
+                     Active_                                    standard_
+              Obs    Customer        n    missing       mean       dev       maximum    median    mininum
+
+               1     Active         36       0       50.9444     23.0700        93       52.5         4
+               2     Deactivated    17       2       56.7647     22.0214        86       55.0        18
+
+                         PROVINCE DISTRIBUTION OF CUSTOMERS OF ACTIVE AND DEACTIVATED CUSTOMERS                        4
+                                                                                   21:32 Monday, December 14, 2026
+
+                                                   The FREQ Procedure
+
+                                          Table of Active_Customer by Province
+
+                            Active_Customer     Province(Province)
+
+                            Frequency  |
+                            Percent    |AB      |BC      |NS      |ON      |QC      |  Total
+                            -----------+--------+--------+--------+--------+--------+
+                            Active     |      4 |      9 |      4 |     16 |      2 |     35
+                                       |   7.41 |  16.67 |   7.41 |  29.63 |   3.70 |  64.81
+                            -----------+--------+--------+--------+--------+--------+
+                            Deactivated|      6 |      3 |      3 |      6 |      1 |     19
+                                       |  11.11 |   5.56 |   5.56 |  11.11 |   1.85 |  35.19
+                            -----------+--------+--------+--------+--------+--------+
+                            Total            10       12        7       22        3       54
+                                          18.52    22.22    12.96    40.74     5.56   100.00
+
+                                                 Frequency Missing = 1
+
+                                                         SALES                     21:32 Monday, December 14, 2026     5
+
+                                                  The MEANS Procedure
+
+                                         Analysis Variable : Sales Sales Amount
+
+    N  N Miss       Minimum  Lower Quartile        Median          Mean  Upper Quartile       Maximum  Quartile Range
+   ------------------------------------------------------------------------------------------------------------------
+   50       5          2.00           31.00         80.50        167.48          128.00       1067.00           97.00
+   ------------------------------------------------------------------------------------------------------------------
+
+                                                           Std Dev
+                                                      ------------
+                                                            243.43
+                                                      ------------
+
+

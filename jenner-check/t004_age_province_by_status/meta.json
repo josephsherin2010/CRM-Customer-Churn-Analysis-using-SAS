@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_age_province_by_status",
+  "source_file": "Sherin_Project_Code AdvSAS.sas",
+  "source_blob_sha": "975bdfbe5e79bf0383228ee286198a9d777598d1",
+  "source_commit": "ab9c56e9eac3cd78ace795bdbdd7fe2025c42943",
+  "notes": "Age distribution by status (PROC UNIVARIATE), province by status, sales MEANS. Edits: INFILE path replaced by inline datalines (same INPUT statement), only the steps listed run."
+}

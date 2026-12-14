@@ -1,0 +1,44 @@
+                                                   The Jenner System               21:32 Monday, December 14, 2026     1
+
+Activated_Count  Deactivated_Count
+----------------------------------
+             55                 19
+                                                   The Jenner System               21:32 Monday, December 14, 2026     2
+
+Total_Obs  Unique_AccNo
+-----------------------
+       55            55
+                                      Activated and Deactivated Customer Frequency                                     3
+                                                                                   21:32 Monday, December 14, 2026
+
+                                                   The FREQ Procedure
+
+                                        Active_Customer    Frequency     Percent
+                                        ----------------------------------------
+                                        Active                   36       65.45
+                                        Deactivated              19       34.55
+                                                  DEACTIVATION REASON              21:32 Monday, December 14, 2026     4
+
+                                                   The FREQ Procedure
+
+                                                  Deactivation Reason
+
+                                                                    Cumulative    Cumulative
+                            DeactReason    Frequency     Percent     Frequency      Percent
+                            ----------------------------------------------------------------
+                            COMP                  2       11.11             2        11.11
+                            DEBT                  6       33.33             8        44.44
+                            MOVE                  3       16.67            11        61.11
+                            NEED                  5       27.78            16        88.89
+                            TECH                  2       11.11            18       100.00
+
+                                                 Frequency Missing = 1
+                                       Earliest Activation and Deactivation Date                                       5
+                                                                                   21:32 Monday, December 14, 2026
+
+                     Total_        Earliest_           Latest_            Earliest_             Latest_
+            Obs    Customers    Activation_Date    Activation_Date    Deactivation_Date    Deactivation_Date
+
+             1         55          30JAN1999          31DEC2000           15OCT1999            15JAN2001
+
+

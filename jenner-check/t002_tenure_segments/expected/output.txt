@@ -1,0 +1,179 @@
+                                                   The Jenner System               21:32 Monday, December 14, 2026     1
+
+                                                                                C
+                                                                                u
+                                                                                s
+                                                                                t
+                                             D                                  o                        T
+                                             e   G   D                          m                        e
+                                             a   o   e                          e                        n       A
+                                             c   o R a     P                    r                        u       g
+                                          D  t   d a l     r                    _                        r       e
+              A                           e  R   C t e     o                    S             T          e       _
+              c                A          a  e   r e r     v             S      t             e          _       G
+              c                c          c  a   e P T     i             a      a             n          D       r
+      O       t                t          t  s   d l y   A n             l      t             u          a       o
+      b       n                d          d  o   i a p   g c             e      u             r          y       u
+      s       o                t          t  n   t n e   e e             s      s             e          s       p
+
+      1 1176913194483 06/20/1999          .      0 1 A1 58 BC      $128.00 Active      Over 1 year      580  41-60
+      2 1176914599423 10/04/1999 10/15/1999 NEED 1 1 A1 45 AB       $72.00 Deactivated < 30 days         11  41-60
+      3 1176951913656 07/01/2000          .      0 1 A1 57 BC      $593.00 Active      61 Days - 1 year 203  41-60
+      4 1177066422248 04/26/1999 01/15/2001 NEED 0 1 A2 55 NS       $44.00 Deactivated Over 1 year      630  41-60
+      5 1177113886410 09/13/2000 01/08/2001 COMP 0 1 C1 45 ON       $63.00 Deactivated 61 Days - 1 year 117  41-60
+      6 1177203297972 08/12/1999 10/25/2000 DEBT 0 2 C1  . NS       $71.00 Deactivated Over 1 year      440      .
+      7 1177432792420 09/01/2000 09/29/2000 NEED 0 1 A1 50 BC       $26.00 Deactivated < 30 days         28  41-60
+      8 1177497023415 08/07/1999 12/06/1999 DEBT 0 2 A1 22 ON       $47.00 Deactivated 61 Days - 1 year 121  21-40
+      9 1177860274415 08/17/1999 04/25/2000 TECH 1 1 B1 18 ON       $82.00 Deactivated 61 Days - 1 year 252   <=20
+     10 1177861956756 01/30/1999 10/17/2000 DEBT 1 2 B1 86 NS      $135.00 Deactivated Over 1 year      626 Senior
+     11 1178018269368 11/26/1999 11/09/2000 DEBT 0 1 A2 81 ON       $39.00 Deactivated 61 Days - 1 year 349 Senior
+     12 1178077688934 12/11/1999 03/21/2000 MOVE 1 1 A1 86 AB      $915.00 Deactivated 61 Days - 1 year 101 Senior
+     13 1178198047514 04/11/2000 10/13/2000 MOVE 0 1 B1 54 ON       $31.00 Deactivated 61 Days - 1 year 185  41-60
+     14 1178302673724 06/26/2000 07/27/2000 NEED 0 1 A1 66 AB       $88.00 Deactivated 31 - 60 days      31 Senior
+     15 1178591077408 11/12/1999 01/04/2001 MOVE 0 2 A1 75 BC       $20.00 Deactivated Over 1 year      419 Senior
+     16 1213301856103 01/18/2000          .      0 1 B1 42 ON      $105.00 Active      Over 1 year      368  41-60
+     17 1250581742458 12/31/2000          .      1 2 A1 87 AB       $27.00 Active      < 30 days         20 Senior
+     18 1286743144044 07/19/1999          .      0 3 A1 79 BC      $496.00 Active      Over 1 year      551 Senior
+     19 1322607550428 01/21/2000          .      1 1 C1 61 BC       $22.00 Active      Over 1 year      365 Senior
+     20 1358023533012 12/20/2000          .      1 1 A1 51 ON       $47.00 Active      31 - 60 days      31  41-60
+
+                                                TENURE VS ACCOUNT STATUS           21:32 Monday, December 14, 2026     2
+
+                                                   The FREQ Procedure
+
+                                           Table of Customer_Status by Tenure
+
+                                Customer_Status     Tenure
+
+                                Frequency  |
+                                Percent    |31 - 60 |61 Days |< 30 day|Over 1 y|  Total
+                                           |days    |- 1 year|s       |ear     |
+                                -----------+--------+--------+--------+--------+
+                                Active     |      4 |     16 |      1 |     15 |     36
+                                           |   7.27 |  29.09 |   1.82 |  27.27 |  65.45
+                                -----------+--------+--------+--------+--------+
+                                Deactivated|      1 |     10 |      2 |      6 |     19
+                                           |   1.82 |  18.18 |   3.64 |  10.91 |  34.55
+                                -----------+--------+--------+--------+--------+
+                                Total             5       26        3       21       55
+                                               9.09    47.27     5.45    38.18   100.00
+
+                                             TENURE SEGMENT VS GOOD CREDIT         21:32 Monday, December 14, 2026     3
+
+                                                   The FREQ Procedure
+
+                                             Table of Tenure by GoodCredit
+
+                                       Tenure           GoodCredit(Good Credit)
+
+                                       Frequency       |
+                                       Percent         |       0|       1|  Total
+                                       ----------------+--------+--------+
+                                       31 - 60 days    |      2 |      3 |      5
+                                                       |   3.64 |   5.45 |   9.09
+                                       ----------------+--------+--------+
+                                       61 Days - 1 year|     11 |     15 |     26
+                                                       |  20.00 |  27.27 |  47.27
+                                       ----------------+--------+--------+
+                                       < 30 days       |      1 |      2 |      3
+                                                       |   1.82 |   3.64 |   5.45
+                                       ----------------+--------+--------+
+                                       Over 1 year     |      7 |     14 |     21
+                                                       |  12.73 |  25.45 |  38.18
+                                       ----------------+--------+--------+
+                                       Total                 21       34       55
+                                                          38.18    61.82   100.00
+
+                                      Statistics for Table of Tenure by GoodCredit
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     3      0.4335    0.9332
+                                 Likelihood Ratio Chi-Square    3      0.4356    0.9328
+                                 Mantel-Haenszel Chi-Square     1      0.3415    0.5589
+                                 Phi Coefficient                       0.0888
+                                 Contingency Coefficient               0.0884
+                                 Cramer's V                            0.0888
+
+            WARNING: 50% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+                                                    Sample Size = 55
+
+                                              TENURE SEGMENT VS RATE PLAN          21:32 Monday, December 14, 2026     4
+
+                                                   The FREQ Procedure
+
+                                              Table of Tenure by RatePlan
+
+                                  Tenure           RatePlan(Rate Plan)
+
+                                  Frequency       |
+                                  Percent         |       1|       2|       3|  Total
+                                  ----------------+--------+--------+--------+
+                                  31 - 60 days    |      3 |      2 |      0 |      5
+                                                  |   5.45 |   3.64 |   0.00 |   9.09
+                                  ----------------+--------+--------+--------+
+                                  61 Days - 1 year|     22 |      3 |      1 |     26
+                                                  |  40.00 |   5.45 |   1.82 |  47.27
+                                  ----------------+--------+--------+--------+
+                                  < 30 days       |      2 |      1 |      0 |      3
+                                                  |   3.64 |   1.82 |   0.00 |   5.45
+                                  ----------------+--------+--------+--------+
+                                  Over 1 year     |     12 |      5 |      4 |     21
+                                                  |  21.82 |   9.09 |   7.27 |  38.18
+                                  ----------------+--------+--------+--------+
+                                  Total                 39       11        5       55
+                                                     70.91    20.00     9.09   100.00
+
+                                       Statistics for Table of Tenure by RatePlan
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     6      7.4954    0.2774
+                                 Likelihood Ratio Chi-Square    6      7.7806    0.2546
+                                 Mantel-Haenszel Chi-Square     1      3.5341    0.0601
+                                 Phi Coefficient                       0.3692
+                                 Contingency Coefficient               0.3463
+                                 Cramer's V                            0.2610
+
+            WARNING: 75% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+                                                    Sample Size = 55
+
+                                           CUSTOMER STATUS VS TENURE SEGMENTS      21:32 Monday, December 14, 2026     5
+
+                                                   The FREQ Procedure
+
+                                           Table of Customer_Status by Tenure
+
+                                Customer_Status     Tenure
+
+                                Frequency  |
+                                Percent    |31 - 60 |61 Days |< 30 day|Over 1 y|  Total
+                                           |days    |- 1 year|s       |ear     |
+                                -----------+--------+--------+--------+--------+
+                                Active     |      4 |     16 |      1 |     15 |     36
+                                           |   7.27 |  29.09 |   1.82 |  27.27 |  65.45
+                                -----------+--------+--------+--------+--------+
+                                Deactivated|      1 |     10 |      2 |      6 |     19
+                                           |   1.82 |  18.18 |   3.64 |  10.91 |  34.55
+                                -----------+--------+--------+--------+--------+
+                                Total             5       26        3       21       55
+                                               9.09    47.27     5.45    38.18   100.00
+
+                                   Statistics for Table of Customer_Status by Tenure
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     3      2.3445    0.5040
+                                 Likelihood Ratio Chi-Square    3      2.3077    0.5110
+                                 Mantel-Haenszel Chi-Square     1      0.0462    0.8298
+                                 Phi Coefficient                       0.2065
+                                 Contingency Coefficient               0.2022
+                                 Cramer's V                            0.2065
+
+            WARNING: 50% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+                                                    Sample Size = 55
+
+
